@@ -1,9 +1,3 @@
-from flask import Flask, render_template, request
-app = Flask(__name__)
-
-@app.route("/")
-def home():
-    return render_template("viewer.html")
-
-if __name__ == "__main__":
-    app.run(debug=True)
+version https://git-lfs.github.com/spec/v1
+oid sha256:eba119a8a5bb89cd83958bae4e9417a4af18a696048af508c81d6d2f70ba41e3
+size 202
